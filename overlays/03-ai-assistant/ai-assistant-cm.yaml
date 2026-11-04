@@ -38,8 +38,8 @@ data:
             "apiKey": "_LLM_API_KEY_"
           },
           "models": {
-            "qwen3-235b": {
-              "name": "qwen3-235b",
+            "qwen3-235b-a22b": {
+              "name": "qwen3-235b-a22b",
               "limit": {
                 "context": 262144,
                 "output": 262144
@@ -49,7 +49,7 @@ data:
           }
         }
       },
-      "model": "lite-maas/qwen3-235b",
+      "model": "lite-maas/qwen3-235b-a22b",
       "agent": {
         "plan": {
           "options": {},
