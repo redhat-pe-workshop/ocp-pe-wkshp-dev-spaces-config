@@ -11,6 +11,20 @@ metadata:
     app.kubernetes.io/part-of: che.eclipse.org
     app.kubernetes.io/component: workspaces-config
 data:
+  opencode-rhdh.json: |-
+    {
+      "$schema": "https://opencode.ai/config.json",
+      "mcp": {
+        "developer-hub": {
+          "type": "remote",
+          "url": "{env:RHDH_BASE_URL}/api/mcp-actions/v1/bedrock",
+          "oauth": false,
+          "headers": {
+            "Authorization": "Bearer {env:RHDH_MCP_TOKEN}"
+          }
+        }
+      }
+    }
   kilo.jsonc: |-
     {
       "$schema": "https://app.kilo.ai/config.json",
